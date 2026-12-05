@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "NODE_ENV=production NODE_PORT=8004 node server.js",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
     "lint": "eslint .",
     "export": "node scripts/generator.js && next build && node scripts/copy-htaccess.js"
   },
